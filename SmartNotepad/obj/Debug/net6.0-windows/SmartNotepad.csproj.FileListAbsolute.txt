@@ -1,0 +1,14 @@
+C:\Users\cemde\OneDrive\Desktop\notepad\SmartNotepad\bin\Debug\net6.0-windows\SmartNotepad.exe
+C:\Users\cemde\OneDrive\Desktop\notepad\SmartNotepad\bin\Debug\net6.0-windows\SmartNotepad.deps.json
+C:\Users\cemde\OneDrive\Desktop\notepad\SmartNotepad\bin\Debug\net6.0-windows\SmartNotepad.runtimeconfig.json
+C:\Users\cemde\OneDrive\Desktop\notepad\SmartNotepad\bin\Debug\net6.0-windows\SmartNotepad.dll
+C:\Users\cemde\OneDrive\Desktop\notepad\SmartNotepad\bin\Debug\net6.0-windows\SmartNotepad.pdb
+C:\Users\cemde\OneDrive\Desktop\notepad\SmartNotepad\obj\Debug\net6.0-windows\SmartNotepad.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cemde\OneDrive\Desktop\notepad\SmartNotepad\obj\Debug\net6.0-windows\SmartNotepad.AssemblyInfoInputs.cache
+C:\Users\cemde\OneDrive\Desktop\notepad\SmartNotepad\obj\Debug\net6.0-windows\SmartNotepad.AssemblyInfo.cs
+C:\Users\cemde\OneDrive\Desktop\notepad\SmartNotepad\obj\Debug\net6.0-windows\SmartNotepad.csproj.CoreCompileInputs.cache
+C:\Users\cemde\OneDrive\Desktop\notepad\SmartNotepad\obj\Debug\net6.0-windows\SmartNotepad.dll
+C:\Users\cemde\OneDrive\Desktop\notepad\SmartNotepad\obj\Debug\net6.0-windows\refint\SmartNotepad.dll
+C:\Users\cemde\OneDrive\Desktop\notepad\SmartNotepad\obj\Debug\net6.0-windows\SmartNotepad.pdb
+C:\Users\cemde\OneDrive\Desktop\notepad\SmartNotepad\obj\Debug\net6.0-windows\SmartNotepad.genruntimeconfig.cache
+C:\Users\cemde\OneDrive\Desktop\notepad\SmartNotepad\obj\Debug\net6.0-windows\ref\SmartNotepad.dll
